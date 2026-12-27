@@ -18,11 +18,17 @@ This is a **curated public research snapshot**, not a production deployment, a c
 - [Public smoke test](examples/public-language-smoke.mjs): synthetic source, lexicon validation and U3 round-trip.
 - [Development timeline](TIMELINE.md) and [source provenance](PROVENANCE.md).
 
+## Getting started / Быстрый старт
+
+**[Installation and first run — English / Русский](GETTING_STARTED.md)**: download via Git or ZIP, set up Node.js and Python, run the language example and regression tests, and understand what is and is not included.
+
 ## Reproduce
 
 Requirements: a modern Node.js with ES modules and Python 3 (standard library).
 
 ```sh
+git clone https://github.com/fitogrowbox-ctrl/OMAC-MASTER-OPEN.git
+cd OMAC-MASTER-OPEN
 node examples/public-language-smoke.mjs
 cd omac/validation
 python -m unittest discover -v
