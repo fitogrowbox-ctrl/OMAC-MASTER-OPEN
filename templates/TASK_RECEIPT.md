@@ -1,0 +1,21 @@
+# OMAC task / receipt — public starter template
+
+- TASK_ID: [unique ID]
+- CYCLE_ID: [unique execution ID]
+- Founder approval / scope: [reference]
+- Assignee and generation: [role/Gn]
+- Source ref + immutable version: [commit/file version/hash]
+- Objective:
+- Acceptance criteria:
+- Restrictions:
+- Dispatch: NOT_SENT / SENT / UNKNOWN
+- Receipt acknowledgment: UNKNOWN / ACK with evidence
+- Execution: NOT_STARTED / RUNNING / COMPLETE / BLOCKED / UNKNOWN
+- Result: [actual work only]
+- Artifact and digest:
+- Tests and observed outputs:
+- Limitations / blockers:
+- Independent QA: PASS / PARTIAL / REWORK / HOLD / UNKNOWN
+- QA examiner and evidence:
+- Rollback:
+- Next action:

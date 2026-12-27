@@ -18,6 +18,10 @@ This is a **curated public research snapshot**, not a production deployment, a c
 - [Public smoke test](examples/public-language-smoke.mjs): synthetic source, lexicon validation and U3 round-trip.
 - [Development timeline](TIMELINE.md) and [source provenance](PROVENANCE.md).
 
+## Build your own OMAC agent network / Создайте свою сеть агентов
+
+**[Agent network deployment and reincarnation guide — English / Русский](AGENT_NETWORK.md)**: private GitHub, Google Drive, independent agent roles, evidence receipts, and generation continuity. Includes copyable templates. Manual reference workflow; not a one-click platform or proof of native model memory transfer.
+
 ## Getting started / Быстрый старт
 
 **[Installation and first run — English / Русский](GETTING_STARTED.md)**: download via Git or ZIP, set up Node.js and Python, run the language example and regression tests, and understand what is and is not included.

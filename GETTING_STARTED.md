@@ -2,6 +2,8 @@
 
 [English](#english) · [Русский](#русский)
 
+**Want to build your own agent network with GitHub, Google Drive and agent reincarnation? / Хотите создать сеть агентов с GitHub, Google Drive и реинкарнацией?** [Agent network guide / Руководство по сети агентов](AGENT_NETWORK.md).
+
 ## English
 
 ### What you can run today
