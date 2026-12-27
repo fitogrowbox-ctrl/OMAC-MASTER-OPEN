@@ -1,0 +1,844 @@
+{
+  "schema": "OMAC_L2_FACTORED_LEXICON_RULES_V1",
+  "version": "2.0.0",
+  "published_on": "2026-11-07",
+  "parent": "memory/language/OMAC_AGENT_LEXICON_L1_V1_1.json",
+  "parent_git_blob": "77f2f2a3f7e680505cfadbdf790d086b2e4ad54e",
+  "format": "L1/<CATEGORY>/<NNN>",
+  "preserved_atomic_terms": 300,
+  "generated_compositional_terms": 2700,
+  "total_defined_semantic_entries": 3000,
+  "category_count": 12,
+  "entries_per_category": 250,
+  "root_count": 108,
+  "facet_count": 25,
+  "mapping": "For each category, codes 001..025 preserve original atomic L1.1 meanings. For codes 026..250, index=code-26, root=floor(index/25), facet=index%25. Unique composed entry is subject root + process facet. Reversible and finite. Codes 251..999 are UNDEFINED.",
+  "roots": {
+    "A": [
+      {
+        "slug": "agent-identity",
+        "ru": "идентичность агента",
+        "en": "agent identity",
+        "definition_en": "Declared separation of agent roles, execution context and source-attested identity."
+      },
+      {
+        "slug": "delegation-contract",
+        "ru": "договор делегирования",
+        "en": "delegation contract",
+        "definition_en": "A bounded assignment of delegated responsibility from an authorized actor."
+      },
+      {
+        "slug": "capability-inventory",
+        "ru": "реестр возможностей",
+        "en": "capability inventory",
+        "definition_en": "The observed set of operations a participant actually can perform."
+      },
+      {
+        "slug": "role-binding",
+        "ru": "привязка роли",
+        "en": "role binding",
+        "definition_en": "The versioned link between declared responsibilities and an execution context."
+      },
+      {
+        "slug": "executor-attestation",
+        "ru": "аттестация исполнителя",
+        "en": "executor attestation",
+        "definition_en": "Evidence of which exact runtime or device performed an action."
+      },
+      {
+        "slug": "reviewer-assignment",
+        "ru": "назначение проверяющего",
+        "en": "reviewer assignment",
+        "definition_en": "A specific independent reviewer allocated to an evaluation."
+      },
+      {
+        "slug": "team-membership",
+        "ru": "состав команды",
+        "en": "team membership",
+        "definition_en": "The documented membership of a team at an observed time."
+      },
+      {
+        "slug": "successor-role",
+        "ru": "роль преемника",
+        "en": "successor role",
+        "definition_en": "The work scope authorized for a successor without inheriting identity."
+      },
+      {
+        "slug": "collaboration-agreement",
+        "ru": "соглашение о сотрудничестве",
+        "en": "collaboration agreement",
+        "definition_en": "A recorded boundary for participation in a shared task."
+      }
+    ],
+    "M": [
+      {
+        "slug": "semantic-memory",
+        "ru": "смысловая память",
+        "en": "semantic memory",
+        "definition_en": "Interpreted concepts linked to a verified source rather than free-form recall."
+      },
+      {
+        "slug": "memory-snapshot",
+        "ru": "снимок памяти",
+        "en": "memory snapshot",
+        "definition_en": "A source-versioned frozen memory state."
+      },
+      {
+        "slug": "memory-capsule",
+        "ru": "капсула памяти",
+        "en": "memory capsule",
+        "definition_en": "A permission-scoped transport bundle of memory records."
+      },
+      {
+        "slug": "memory-index",
+        "ru": "индекс памяти",
+        "en": "memory index",
+        "definition_en": "A navigation table mapping canonical memory IDs to sources."
+      },
+      {
+        "slug": "memory-extraction",
+        "ru": "извлечение памяти",
+        "en": "memory extraction",
+        "definition_en": "A source-based extraction operation from a permitted archive."
+      },
+      {
+        "slug": "memory-revision",
+        "ru": "ревизия памяти",
+        "en": "memory revision",
+        "definition_en": "An append-only correction to a prior memory assertion."
+      },
+      {
+        "slug": "memory-provenance",
+        "ru": "происхождение памяти",
+        "en": "memory provenance",
+        "definition_en": "The evidence path supporting an attributed memory fact."
+      },
+      {
+        "slug": "memory-handoff",
+        "ru": "передача памяти",
+        "en": "memory handoff",
+        "definition_en": "A transfer of permitted recovery pointers across contexts."
+      },
+      {
+        "slug": "memory-retrieval",
+        "ru": "поиск по памяти",
+        "en": "memory retrieval",
+        "definition_en": "A query that resolves recorded facts through source checks."
+      }
+    ],
+    "S": [
+      {
+        "slug": "primary-source",
+        "ru": "первичный источник",
+        "en": "primary source",
+        "definition_en": "The earliest authoritative record directly bearing a claim."
+      },
+      {
+        "slug": "document-revision",
+        "ru": "редакция документа",
+        "en": "document revision",
+        "definition_en": "A specific immutable revision of a document."
+      },
+      {
+        "slug": "source-checksum",
+        "ru": "контрольная сумма источника",
+        "en": "source checksum",
+        "definition_en": "A digest tied to exact fetched source bytes."
+      },
+      {
+        "slug": "evidence-citation",
+        "ru": "ссылка на доказательство",
+        "en": "evidence citation",
+        "definition_en": "A locator to material supporting a specific assertion."
+      },
+      {
+        "slug": "source-link",
+        "ru": "адрес источника",
+        "en": "source link",
+        "definition_en": "An identifier or URL resolving to a source object."
+      },
+      {
+        "slug": "provenance-chain",
+        "ru": "цепочка происхождения",
+        "en": "provenance chain",
+        "definition_en": "A verifiable sequence of attribution between source and conclusion."
+      },
+      {
+        "slug": "source-cache",
+        "ru": "кеш источников",
+        "en": "source cache",
+        "definition_en": "A verified local copy of a source version."
+      },
+      {
+        "slug": "source-locator",
+        "ru": "указатель источника",
+        "en": "source locator",
+        "definition_en": "A stable location reference for retrieval."
+      },
+      {
+        "slug": "source-manifest",
+        "ru": "манифест источников",
+        "en": "source manifest",
+        "definition_en": "A versioned inventory of source references and versions."
+      }
+    ],
+    "T": [
+      {
+        "slug": "scheduled-task",
+        "ru": "задание по расписанию",
+        "en": "scheduled task",
+        "definition_en": "A bounded job triggered by a declared schedule."
+      },
+      {
+        "slug": "work-item",
+        "ru": "элемент работы",
+        "en": "work item",
+        "definition_en": "An individually identifiable unit of work."
+      },
+      {
+        "slug": "issue-request",
+        "ru": "запрос в issue",
+        "en": "issue request",
+        "definition_en": "An issue-backed job request that has not necessarily executed."
+      },
+      {
+        "slug": "queue-lease",
+        "ru": "аренда очереди",
+        "en": "queue lease",
+        "definition_en": "A timed claim reserving work for one consumer."
+      },
+      {
+        "slug": "job-batch",
+        "ru": "пакет заданий",
+        "en": "job batch",
+        "definition_en": "An identified group of jobs sharing a declared scope."
+      },
+      {
+        "slug": "task-dependency",
+        "ru": "зависимость задачи",
+        "en": "task dependency",
+        "definition_en": "A prerequisite that controls admission of a task."
+      },
+      {
+        "slug": "task-outcome",
+        "ru": "результат задачи",
+        "en": "task outcome",
+        "definition_en": "An observed deliverable linked to a task input."
+      },
+      {
+        "slug": "task-cursor",
+        "ru": "курсор задания",
+        "en": "task cursor",
+        "definition_en": "A persistent pointer into task completion history."
+      },
+      {
+        "slug": "dispatch-envelope",
+        "ru": "оболочка диспетчеризации",
+        "en": "dispatch envelope",
+        "definition_en": "A structured task routing record that is not executable code."
+      }
+    ],
+    "E": [
+      {
+        "slug": "test-assertion",
+        "ru": "контрольное утверждение",
+        "en": "test assertion",
+        "definition_en": "A falsifiable condition checked by a test."
+      },
+      {
+        "slug": "qa-result",
+        "ru": "результат QA",
+        "en": "QA result",
+        "definition_en": "A reviewer verdict with a declared verification scope."
+      },
+      {
+        "slug": "independent-oracle",
+        "ru": "независимый эталон",
+        "en": "independent oracle",
+        "definition_en": "An expected result derived separately from implementation."
+      },
+      {
+        "slug": "negative-test",
+        "ru": "негативный тест",
+        "en": "negative test",
+        "definition_en": "An invalid or hostile input that should fail safely."
+      },
+      {
+        "slug": "evidence-record",
+        "ru": "запись доказательств",
+        "en": "evidence record",
+        "definition_en": "A traceable observation associated with a claim."
+      },
+      {
+        "slug": "acceptance-gate",
+        "ru": "условие приёмки",
+        "en": "acceptance gate",
+        "definition_en": "A specific requirement before acceptance."
+      },
+      {
+        "slug": "source-witness",
+        "ru": "свидетель источника",
+        "en": "source witness",
+        "definition_en": "An independent observation of source existence or content."
+      },
+      {
+        "slug": "runtime-observation",
+        "ru": "наблюдение выполнения",
+        "en": "runtime observation",
+        "definition_en": "A measured event from an executing environment."
+      },
+      {
+        "slug": "release-verdict",
+        "ru": "вердикт выпуска",
+        "en": "release verdict",
+        "definition_en": "An explicitly scoped decision on release readiness."
+      }
+    ],
+    "G": [
+      {
+        "slug": "access-grant",
+        "ru": "разрешение доступа",
+        "en": "access grant",
+        "definition_en": "A scoped permission authorizing access to an asset."
+      },
+      {
+        "slug": "consent-record",
+        "ru": "запись согласия",
+        "en": "consent record",
+        "definition_en": "A recorded scope of direct subject consent."
+      },
+      {
+        "slug": "permission-check",
+        "ru": "проверка полномочий",
+        "en": "permission check",
+        "definition_en": "An evaluation of current authorization for an operation."
+      },
+      {
+        "slug": "policy-revision",
+        "ru": "редакция политики",
+        "en": "policy revision",
+        "definition_en": "A versioned change in permitted behavior."
+      },
+      {
+        "slug": "authority-epoch",
+        "ru": "эпоха полномочий",
+        "en": "authority epoch",
+        "definition_en": "A revision of who is authorized to act."
+      },
+      {
+        "slug": "tenant-boundary",
+        "ru": "граница арендатора",
+        "en": "tenant boundary",
+        "definition_en": "An isolation boundary between data subjects or tenants."
+      },
+      {
+        "slug": "data-disclosure",
+        "ru": "раскрытие данных",
+        "en": "data disclosure",
+        "definition_en": "A release of information requiring current authorization."
+      },
+      {
+        "slug": "audit-exception",
+        "ru": "исключение аудита",
+        "en": "audit exception",
+        "definition_en": "A specifically recorded deviation from an audit requirement."
+      },
+      {
+        "slug": "approval-request",
+        "ru": "запрос согласования",
+        "en": "approval request",
+        "definition_en": "A request for a valid current permission decision."
+      }
+    ],
+    "D": [
+      {
+        "slug": "event-timestamp",
+        "ru": "метка времени события",
+        "en": "event timestamp",
+        "definition_en": "The time an event is represented as happening."
+      },
+      {
+        "slug": "observation-timestamp",
+        "ru": "метка времени наблюдения",
+        "en": "observation timestamp",
+        "definition_en": "The time an event was first observed by the system."
+      },
+      {
+        "slug": "valid-time-range",
+        "ru": "интервал действия факта",
+        "en": "valid time range",
+        "definition_en": "The time interval for which a fact is asserted to apply."
+      },
+      {
+        "slug": "knowledge-cutoff",
+        "ru": "граница знаний по времени",
+        "en": "knowledge cutoff",
+        "definition_en": "A bound excluding future-known data from historical queries."
+      },
+      {
+        "slug": "timezone-offset",
+        "ru": "смещение часового пояса",
+        "en": "timezone offset",
+        "definition_en": "An offset that must be normalized for comparisons."
+      },
+      {
+        "slug": "temporal-ordering",
+        "ru": "временной порядок",
+        "en": "temporal ordering",
+        "definition_en": "A causal or timestamp based order of records."
+      },
+      {
+        "slug": "event-sequence",
+        "ru": "последовательность событий",
+        "en": "event sequence",
+        "definition_en": "The immutable ordered event stream."
+      },
+      {
+        "slug": "revision-timeline",
+        "ru": "хронология редакций",
+        "en": "revision timeline",
+        "definition_en": "The sequence of versions across valid and observed times."
+      },
+      {
+        "slug": "historical-snapshot",
+        "ru": "исторический снимок",
+        "en": "historical snapshot",
+        "definition_en": "A stored representation of state at a defined historical cutoff."
+      }
+    ],
+    "C": [
+      {
+        "slug": "cpu-workload",
+        "ru": "вычислительная нагрузка CPU",
+        "en": "CPU workload",
+        "definition_en": "A quantified unit of CPU execution work."
+      },
+      {
+        "slug": "byte-transport",
+        "ru": "передача байтов",
+        "en": "byte transport",
+        "definition_en": "Bytes crossing a measured communication boundary."
+      },
+      {
+        "slug": "model-token-budget",
+        "ru": "бюджет токенов модели",
+        "en": "model token budget",
+        "definition_en": "The measured or allocated tokenizer budget of an LLM task."
+      },
+      {
+        "slug": "codec-version",
+        "ru": "версия кодировщика",
+        "en": "codec version",
+        "definition_en": "A versioned implementation of message serialization."
+      },
+      {
+        "slug": "compaction-ratio",
+        "ru": "коэффициент сжатия",
+        "en": "compaction ratio",
+        "definition_en": "The ratio between compared serialized byte counts."
+      },
+      {
+        "slug": "cache-state",
+        "ru": "состояние кеша",
+        "en": "cache state",
+        "definition_en": "A versioned view of retained cached data."
+      },
+      {
+        "slug": "arithmetic-precision",
+        "ru": "арифметическая точность",
+        "en": "arithmetic precision",
+        "definition_en": "Numeric representation limitations affecting computed results."
+      },
+      {
+        "slug": "measurement-sample",
+        "ru": "измерительная выборка",
+        "en": "measurement sample",
+        "definition_en": "A sample used in a benchmark or performance comparison."
+      },
+      {
+        "slug": "performance-baseline",
+        "ru": "базовый уровень производительности",
+        "en": "performance baseline",
+        "definition_en": "A frozen comparator for performance changes."
+      }
+    ],
+    "N": [
+      {
+        "slug": "node-process",
+        "ru": "процесс ноды",
+        "en": "node process",
+        "definition_en": "A running operating-system process of a physical compute node."
+      },
+      {
+        "slug": "device-heartbeat",
+        "ru": "пульс устройства",
+        "en": "device heartbeat",
+        "definition_en": "A time-stamped liveness message sent from a device."
+      },
+      {
+        "slug": "polling-cycle",
+        "ru": "цикл опроса",
+        "en": "polling cycle",
+        "definition_en": "A repeated check for eligible work or evidence."
+      },
+      {
+        "slug": "worker-queue",
+        "ru": "очередь обработчика",
+        "en": "worker queue",
+        "definition_en": "A list of tasks eligible for a worker process."
+      },
+      {
+        "slug": "job-receipt",
+        "ru": "квитанция задания",
+        "en": "job receipt",
+        "definition_en": "An output receipt claimed by a worker after task processing."
+      },
+      {
+        "slug": "device-temperature",
+        "ru": "температура устройства",
+        "en": "device temperature",
+        "definition_en": "A temperature observation relevant to safe work."
+      },
+      {
+        "slug": "battery-state",
+        "ru": "состояние батареи",
+        "en": "battery state",
+        "definition_en": "The measured state of a device power supply."
+      },
+      {
+        "slug": "network-link",
+        "ru": "сетевое соединение",
+        "en": "network link",
+        "definition_en": "The connectivity path between device and queue server."
+      },
+      {
+        "slug": "bridge-version",
+        "ru": "версия моста",
+        "en": "bridge version",
+        "definition_en": "A pinned build of a node-to-queue compatibility adapter."
+      }
+    ],
+    "R": [
+      {
+        "slug": "research-hypothesis",
+        "ru": "исследовательская гипотеза",
+        "en": "research hypothesis",
+        "definition_en": "A falsifiable scientific prediction."
+      },
+      {
+        "slug": "bhpa-model",
+        "ru": "модель BHPA",
+        "en": "BHPA model",
+        "definition_en": "A specified mathematical model used in black-hole research."
+      },
+      {
+        "slug": "numerical-method",
+        "ru": "численный метод",
+        "en": "numerical method",
+        "definition_en": "A computational approximation method with known error limits."
+      },
+      {
+        "slug": "scalar-field",
+        "ru": "скалярное поле",
+        "en": "scalar field",
+        "definition_en": "A scalar physical quantity defined over spacetime."
+      },
+      {
+        "slug": "horizon-boundary",
+        "ru": "граница горизонта",
+        "en": "horizon boundary",
+        "definition_en": "A physical or numerical boundary at a black-hole horizon."
+      },
+      {
+        "slug": "control-baseline",
+        "ru": "контрольная модель",
+        "en": "control baseline",
+        "definition_en": "A known reference simulation against which a new claim is tested."
+      },
+      {
+        "slug": "convergence-order",
+        "ru": "порядок сходимости",
+        "en": "convergence order",
+        "definition_en": "The scaling law governing discretization error."
+      },
+      {
+        "slug": "experiment-fixture",
+        "ru": "входные данные эксперимента",
+        "en": "experiment fixture",
+        "definition_en": "A frozen set of inputs for a scientific calculation."
+      },
+      {
+        "slug": "scientific-claim",
+        "ru": "научное утверждение",
+        "en": "scientific claim",
+        "definition_en": "A statement requiring empirical or mathematical support."
+      }
+    ],
+    "P": [
+      {
+        "slug": "typed-packet",
+        "ru": "типизированный пакет",
+        "en": "typed packet",
+        "definition_en": "A structured typed message carrying informational fields."
+      },
+      {
+        "slug": "lexicon-version",
+        "ru": "версия словаря",
+        "en": "lexicon version",
+        "definition_en": "A frozen semantic dictionary state."
+      },
+      {
+        "slug": "grammar-rule",
+        "ru": "грамматическое правило",
+        "en": "grammar rule",
+        "definition_en": "A syntactic or semantic constraint on communication."
+      },
+      {
+        "slug": "protocol-negotiation",
+        "ru": "согласование протокола",
+        "en": "protocol negotiation",
+        "definition_en": "A communication handshake between supported transports."
+      },
+      {
+        "slug": "parser-state",
+        "ru": "состояние анализатора",
+        "en": "parser state",
+        "definition_en": "The internal state of a strict data parser."
+      },
+      {
+        "slug": "codec-implementation",
+        "ru": "реализация кодировщика",
+        "en": "codec implementation",
+        "definition_en": "A program encoding or decoding informational messages."
+      },
+      {
+        "slug": "schema-revision",
+        "ru": "редакция схемы",
+        "en": "schema revision",
+        "definition_en": "A backwards-compatible or explicitly breaking data contract."
+      },
+      {
+        "slug": "backward-compatibility",
+        "ru": "обратная совместимость",
+        "en": "backward compatibility",
+        "definition_en": "The ability to decode earlier contract versions."
+      },
+      {
+        "slug": "metadata-header",
+        "ru": "заголовок метаданных",
+        "en": "metadata header",
+        "definition_en": "A transport envelope declaring source and version metadata."
+      }
+    ],
+    "O": [
+      {
+        "slug": "useful-deliverable",
+        "ru": "полезный результат",
+        "en": "useful deliverable",
+        "definition_en": "A real output that advances an assigned goal."
+      },
+      {
+        "slug": "operational-reliability",
+        "ru": "надёжность работы",
+        "en": "operational reliability",
+        "definition_en": "A measured ability to complete work without operational failure."
+      },
+      {
+        "slug": "recovery-time",
+        "ru": "время восстановления",
+        "en": "recovery time",
+        "definition_en": "Elapsed time from interruption to verified useful continuation."
+      },
+      {
+        "slug": "false-positive",
+        "ru": "ложноположительное срабатывание",
+        "en": "false positive",
+        "definition_en": "An incorrect report that an event or defect occurred."
+      },
+      {
+        "slug": "false-negative",
+        "ru": "ложноотрицательное срабатывание",
+        "en": "false negative",
+        "definition_en": "A failure to flag an event or defect that did occur."
+      },
+      {
+        "slug": "source-correctness",
+        "ru": "корректность по источнику",
+        "en": "source correctness",
+        "definition_en": "How closely a statement agrees with verified evidence."
+      },
+      {
+        "slug": "measurable-benefit",
+        "ru": "измеримая польза",
+        "en": "measurable benefit",
+        "definition_en": "A source-grounded improvement in task outcome."
+      },
+      {
+        "slug": "task-throughput",
+        "ru": "пропускная способность задач",
+        "en": "task throughput",
+        "definition_en": "The amount of verified work completed per unit time."
+      },
+      {
+        "slug": "user-acceptance",
+        "ru": "приёмка пользователем",
+        "en": "user acceptance",
+        "definition_en": "Explicit human acceptance of an evaluated result."
+      }
+    ]
+  },
+  "facets": [
+    {
+      "slug": "capture",
+      "ru": "сбор",
+      "en": "capture",
+      "definition_en": "Record the initial input and its source boundary."
+    },
+    {
+      "slug": "normalization",
+      "ru": "нормализация",
+      "en": "normalization",
+      "definition_en": "Convert input into a canonical comparable representation."
+    },
+    {
+      "slug": "routing",
+      "ru": "маршрутизация",
+      "en": "routing",
+      "definition_en": "Select a permitted destination or responsible worker."
+    },
+    {
+      "slug": "admission",
+      "ru": "допуск",
+      "en": "admission",
+      "definition_en": "Determine whether prerequisites allow the operation to proceed."
+    },
+    {
+      "slug": "execution",
+      "ru": "выполнение",
+      "en": "execution",
+      "definition_en": "Perform the declared operation within its authorized scope."
+    },
+    {
+      "slug": "verification",
+      "ru": "проверка факта",
+      "en": "verification",
+      "definition_en": "Independently check the claim against primary evidence."
+    },
+    {
+      "slug": "validation",
+      "ru": "валидация",
+      "en": "validation",
+      "definition_en": "Check that data satisfy the specified schema or constraints."
+    },
+    {
+      "slug": "reconciliation",
+      "ru": "сверка",
+      "en": "reconciliation",
+      "definition_en": "Compare independently obtained observations and resolve discrepancies."
+    },
+    {
+      "slug": "conflict",
+      "ru": "конфликт",
+      "en": "conflict",
+      "definition_en": "Identify contradictory versions or claims that cannot both be accepted."
+    },
+    {
+      "slug": "failure",
+      "ru": "сбой",
+      "en": "failure",
+      "definition_en": "Record an unsuccessful result without relabeling it as completion."
+    },
+    {
+      "slug": "retry",
+      "ru": "повтор",
+      "en": "retry",
+      "definition_en": "Retry idempotently within a bounded policy."
+    },
+    {
+      "slug": "recovery",
+      "ru": "восстановление",
+      "en": "recovery",
+      "definition_en": "Restore a valid version after interruption while retaining provenance."
+    },
+    {
+      "slug": "rollback",
+      "ru": "откат",
+      "en": "rollback",
+      "definition_en": "Revert a reversible change without erasing its audit history."
+    },
+    {
+      "slug": "provenance",
+      "ru": "происхождение",
+      "en": "provenance",
+      "definition_en": "Preserve the traceable origin and version of a claim."
+    },
+    {
+      "slug": "audit",
+      "ru": "аудит",
+      "en": "audit",
+      "definition_en": "Examine evidence against an explicit independent rubric."
+    },
+    {
+      "slug": "freshness",
+      "ru": "актуальность",
+      "en": "freshness",
+      "definition_en": "Measure whether source data remain current at the requested time."
+    },
+    {
+      "slug": "deadline",
+      "ru": "срок",
+      "en": "deadline",
+      "definition_en": "Record a relevant due time without inventing a schedule."
+    },
+    {
+      "slug": "handoff",
+      "ru": "передача",
+      "en": "handoff",
+      "definition_en": "Transfer sufficient verified state for another authorized context to continue."
+    },
+    {
+      "slug": "privacy",
+      "ru": "приватность",
+      "en": "privacy",
+      "definition_en": "Restrict exposure under valid current privacy and consent constraints."
+    },
+    {
+      "slug": "authorization",
+      "ru": "полномочия",
+      "en": "authorization",
+      "definition_en": "Check current rights separately from historical facts."
+    },
+    {
+      "slug": "cost",
+      "ru": "стоимость",
+      "en": "cost",
+      "definition_en": "Measure bytes, tokens, runtime or other declared resource expenditure."
+    },
+    {
+      "slug": "latency",
+      "ru": "задержка",
+      "en": "latency",
+      "definition_en": "Measure elapsed time for a bounded operation."
+    },
+    {
+      "slug": "accuracy",
+      "ru": "точность",
+      "en": "accuracy",
+      "definition_en": "Quantify agreement between observed and independently expected outcomes."
+    },
+    {
+      "slug": "checkpoint",
+      "ru": "контрольная точка",
+      "en": "checkpoint",
+      "definition_en": "Persist a source-pinned intermediate state for reliable resumption."
+    },
+    {
+      "slug": "outcome",
+      "ru": "результат",
+      "en": "outcome",
+      "definition_en": "Record the delivered result and its verification scope."
+    }
+  ],
+  "warning": "3000 unique addressable semantic terms, of which 300 individually defined atomic concepts and 2700 systematically generated specific compounds. Compounds are NOT 2700 independently curated or independently tested scientific concepts. No identities, permissions, evidence or executable commands encoded.",
+  "authority": "All existing 300 meanings remain unchanged. M1 remains an independently verified source namespace; U2 actor and QA flags are untrusted. Do not count potential 11988 slots as words."
+}
